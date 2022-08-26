@@ -1,0 +1,1 @@
+Welcome to the GitHub wiki-based guide for [Wikimedia Foundation website](https://wikimediafoundation.org/).
